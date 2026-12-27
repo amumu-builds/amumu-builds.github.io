@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>刘槐 · 作品</title>
+<meta name="description" content="刘槐的作品集：用 AI 做出来的小工具，持续更新。">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --line:#262d38;
+    --text:#e6edf3; --muted:#9aa7b4; --accent:#f0b429; --accent2:#3fb68b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:64px 24px 80px}
+  .kicker{color:var(--accent);font-size:13px;letter-spacing:.35em;text-transform:uppercase}
+  h1{font-size:clamp(36px,8vw,56px);line-height:1.15;margin:14px 0 8px;font-weight:800}
+  h1 .dot{color:var(--accent)}
+  .tagline{font-size:16.5px;color:var(--muted)}
+  section{margin-top:52px}
+  h2{font-size:15px;letter-spacing:.3em;color:var(--muted);font-weight:600;
+    display:flex;align-items:center;gap:14px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;
+    display:flex;flex-direction:column}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--muted);flex:1}
+  .status{display:inline-block;align-self:flex-start;font-size:12px;border-radius:999px;
+    padding:2px 10px;margin-bottom:12px}
+  .doing{background:rgba(240,180,41,.14);color:var(--accent)}
+  .live{background:rgba(63,182,139,.14);color:var(--accent2)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);
+    border-radius:999px;padding:2px 10px}
+  .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .links a{color:var(--text);text-decoration:none;border:1px solid var(--line);
+    background:var(--panel);border-radius:12px;padding:12px 20px;font-size:15px;transition:border-color .2s}
+  .links a:hover{border-color:var(--accent)}
+  footer{margin-top:72px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:22px}
+  @media (prefers-color-scheme:light){
+    :root{--bg:#faf9f6;--panel:#ffffff;--line:#e5e0d5;--text:#1c1a15;--muted:#6b6558}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Works</p>
+  <h1>作品<span class="dot">.</span></h1>
+  <p class="tagline">用 AI 做出来的小工具。做完一个，放一个。</p>
+
+  <section>
+    <h2>作品列表</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="status live">已上线</span>
+        <h3>个人主页</h3>
+        <p>就是你正在看的这一页。单文件静态站，托管在 GitHub Pages，
+          改完推上去就自动更新。</p>
+        <div class="tags"><span class="tag">HTML / CSS</span><span class="tag">GitHub Pages</span></div>
+      </div>
+      <div class="card">
+        <span class="status doing">验证中</span>
+        <h3>蛋白性价比工具</h3>
+        <p>给瘦子增肌学生的蛋白记录工具：记一勺蛋白粉三秒内完成，
+          确定蛋白与总目标双数显示。先手动验证需求，再决定开发形态。</p>
+        <div class="tags"><span class="tag">PWA</span><span class="tag">本地存储</span><span class="tag">零成本</span></div>
+      </div>
+      <div class="card">
+        <span class="status doing">筹备中</span>
+        <h3>下一个作品</h3>
+        <p>8 周计划里的第二件作品，方向在小脚本与自动化工具之间选，
+          做出来就替换掉这张卡。</p>
+        <div class="tags"><span class="tag">敬请期待</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>链接</h2>
+    <div class="links">
+      <a href="https://github.com/liuhuai12345" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </section>
+
+  <footer>刘槐 · 用 AI 协作搭建 · 托管于 GitHub Pages</footer>
+</div>
+</body>
+</html>
